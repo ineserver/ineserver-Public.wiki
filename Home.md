@@ -5,7 +5,7 @@
 
 # 目次
 ## 皆様に関係のある資料
-[処罰基準（随筆中）](https://github.com/Ine0056/ineserver-Public/wiki/%E5%87%A6%E7%BD%B0%E5%9F%BA%E6%BA%96)
+[処罰基準](https://github.com/Ine0056/ineserver-Public/wiki/%E5%87%A6%E7%BD%B0%E5%9F%BA%E6%BA%96)
 
 [Q&A（随筆中）]()
 
