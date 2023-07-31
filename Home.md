@@ -15,4 +15,4 @@
 []()
 
 ## 案・計画
-[ルール（案）]()
+[ルール（案）](https://github.com/ineserver/ineserver-Public/wiki/%E3%83%AB%E3%83%BC%E3%83%AB%EF%BC%88%E8%A8%88%E7%94%BB%E6%A1%88%E7%BD%AE%E3%81%8D%E5%A0%B4%EF%BC%89)
