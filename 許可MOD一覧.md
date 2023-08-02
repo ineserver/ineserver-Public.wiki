@@ -2,7 +2,7 @@
 
 **最終更新：2023/08/02**
 
-*　Optifine
+* Optifine
 
 　- Optifine HD U l3の一部バージョンを除く
 
