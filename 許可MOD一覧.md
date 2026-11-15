@@ -2,9 +2,8 @@
 
 なお、ここで挙げられているMODを利用したことによる不具合・MOD自体の機能についてのご質問はお受け付けできませんのでご理解ください。
 
-また、いねさばで推奨しているMODパックも配布中です。各種MODや面倒くさい設定を既に行っている物になります。詳しくは[こちら](https://modrinth.com/modpack/1necat_modpack)※外部リンク をご確認ください。
 
-**最終更新：2026/02/06**
+**最終更新：2026/11/15**
 
 * AppleSkin
 
@@ -24,6 +23,8 @@
 
 * Iris
 
+* Litematica
+
 * Mod Menu
 
 * Optifine
@@ -32,6 +33,8 @@
 * OptiFabric
 
 * Sodium
+
+* Syncmatica
 
 * Xaero's Minimap
 
